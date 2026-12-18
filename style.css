@@ -25,3 +25,17 @@ a:hover{
     color: aliceblue !important;
     
 }
+button{
+    background-color: black;
+    cursor:inherit;
+    color: burlywood;
+}
+body.torch{
+    cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='26' font-size='26'>🔥</text></svg>") 4 4,auto;
+}
+body.lantern{
+    cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='26' font-size='26'>🏮</text></svg>") 4 4, auto;
+}
+body.flashlight{
+    cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='26' font-size='26'>🔦</text></svg>") 4 4,auto;
+}
